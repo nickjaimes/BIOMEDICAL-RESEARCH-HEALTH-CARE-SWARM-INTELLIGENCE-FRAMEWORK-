@@ -866,3 +866,9 @@ if __name__ == "__main__":
 ```
 
 This comprehensive framework provides a robust foundation for applying swarm intelligence to biomedical research and healthcare, enabling coordinated, intelligent responses to health challenges while maintaining ethical standards and optimizing resource allocation.
+
+## Index
+
+The contents of this repository, in reading order:
+
+This repository contains no documents beyond this README.
